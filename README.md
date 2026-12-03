@@ -46,6 +46,7 @@ class Atharv:
         ]
         self.interests = [
             "Applied Machine Learning",
+            "Data Science",
             "Agentic AI & LLM Systems",
             "Cloud Architecture",
             "Data Engineering"
@@ -149,43 +150,24 @@ Graduate Teaching Assistant for Agentic AI at the University of Maryland, suppor
 
 ---
 
+
 <!-- ================= TECH STACK ================= -->
 
 ### `❯ cat requirements.txt`
 
-<div align="center">
-
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=python,r,java,mysql&theme=dark" />
-
-**Machine Learning & AI**
-
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark" />
-
-<br>
-
-`XGBoost` · `LangChain` · `LLMs` · `RAG` · `MCP`
-
-`Agentic AI` · `Time Series` · `NLP` · `Vector Databases`
-
-**Cloud & Engineering**
-
-<img src="https://skillicons.dev/icons?i=aws,azure,linux,git,github&theme=dark" />
-
-<br>
-
-`Bedrock` · `Lambda` · `EC2` · `S3` · `DynamoDB`
-
-`API Gateway` · `Cognito` · `Dask`
-
-**Analytics & Visualization**
-
-`Pandas` · `NumPy` · `Power BI` · `Tableau`
-
-`Matplotlib` · `Plotly` · `Streamlit`
-
-</div>
+| Domain | Technologies |
+|:-------|:-------------|
+| Programming | Python, SQL, Java, R |
+| Machine Learning | Scikit-learn, TensorFlow, PyTorch, XGBoost |
+| Generative AI | LLMs, RAG, LangChain, Agentic AI |
+| Vector Databases | ChromaDB, Milvus |
+| Statistical & Time-Series Analysis | PCA, DTW, K-Shape, Clustering, Forecasting |
+| Data Processing | Pandas, NumPy, Dask |
+| Cloud Computing | AWS (Bedrock, Lambda, EC2, S3, API Gateway, Cognito, DynamoDB, CloudWatch, IAM) |
+| Databases | MySQL, DynamoDB |
+| Data Visualization | Power BI, Tableau, Matplotlib, Seaborn, Plotly, ggplot2 |
+| Application Development | Streamlit, REST APIs |
+| Developer Tools | Git, GitHub, Linux, Jupyter |
 
 ---
 
@@ -223,32 +205,6 @@ I enjoy documenting what I learn, simplifying complex technical concepts, and sh
 </a>
 
 [Read more on Medium ↗](https://medium.com/@atharvtembhurnikar)
-
-</div>
-
----
-
-<!-- ================= ACTIVITY ================= -->
-
-### `❯ git log --stat`
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=atharvtem&show_icons=true&theme=github_dark&hide_border=true&bg_color=00000000&rank_icon=github" alt="GitHub statistics"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=atharvtem&layout=compact&theme=github_dark&hide_border=true&bg_color=00000000" alt="Top languages"/>
-
-<br>
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=atharvtem&theme=github-compact&hide_border=true&bg_color=00000000&area=true" alt="Contribution graph"/>
-
-<br>
-
-<details>
-<summary>View LeetCode activity</summary>
-<br>
-<img src="https://leetcard.jacoblin.cool/atharvtem?theme=dark&font=JetBrains%20Mono" alt="LeetCode statistics"/>
-</details>
 
 </div>
 
